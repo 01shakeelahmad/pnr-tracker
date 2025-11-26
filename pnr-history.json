@@ -1,0 +1,1568 @@
+{
+  "checks": [
+    {
+      "timestamp": "2025-11-16T16:19:40.707Z",
+      "pnr": "8639298965",
+      "trainNumber": "18610",
+      "trainName": "Ltt Ranchi Exp",
+      "chartStatus": "Chart Not Prepared",
+      "passengers": [
+        {
+          "number": "1",
+          "currentStatus": "RLWL--13WLRLGN/-/21",
+          "bookingStatus": "P"
+        }
+      ],
+      "coachClass": "SL | GN",
+      "departureTime": "10:00 PM",
+      "departureDate": "28  Nov",
+      "departureStation": "\nManmad Jn (MMR)",
+      "arrivalTime": "12:10 AM",
+      "arrivalDate": "30  Nov",
+      "arrivalStation": "Gaya Jn (GAYA)",
+      "travelTime": "26h 10m"
+    },
+    {
+      "timestamp": "2025-11-16T16:22:16.449Z",
+      "pnr": "8639298965",
+      "trainNumber": "18610",
+      "trainName": "Ltt Ranchi Exp",
+      "chartStatus": "Chart Not Prepared",
+      "passengers": [
+        {
+          "number": "1",
+          "currentStatus": "RLWL--13WLRLGN/-/21",
+          "bookingStatus": "P"
+        }
+      ],
+      "coachClass": "SL | GN",
+      "departureTime": "10:00 PM",
+      "departureDate": "28  Nov",
+      "departureStation": "\nManmad Jn (MMR)",
+      "arrivalTime": "12:10 AM",
+      "arrivalDate": "30  Nov",
+      "arrivalStation": "Gaya Jn (GAYA)",
+      "travelTime": "26h 10m"
+    },
+    {
+      "timestamp": "2025-11-16T16:24:06.380Z",
+      "pnr": "8639298965",
+      "trainNumber": "86392",
+      "trainName": "Ltt Ranchi Exp",
+      "chartStatus": "Chart Not Prepared",
+      "passengers": [
+        {
+          "number": "1",
+          "currentStatus": "RLWL-13",
+          "bookingStatus": "RLGN-21"
+        },
+        {
+          "number": "2",
+          "currentStatus": "RLWL-14",
+          "bookingStatus": "RLGN-22"
+        }
+      ],
+      "coachClass": "SL | GN",
+      "departureTime": "10:00 PM",
+      "departureDate": "28  Nov",
+      "departureStation": "Nov\nManmad Jn (MMR)",
+      "arrivalTime": "12:10 AM",
+      "arrivalDate": "30  Nov",
+      "arrivalStation": "Gaya Jn (GAYA)",
+      "travelTime": "26h 10m"
+    },
+    {
+      "timestamp": "2025-11-16T16:27:24.893Z",
+      "pnr": "8639298965",
+      "trainNumber": "18610",
+      "trainName": "Ltt Ranchi Exp",
+      "chartStatus": "Chart Not Prepared",
+      "passengers": [
+        {
+          "number": "1",
+          "currentStatus": "RLWL--13WLRLGN/-/21",
+          "bookingStatus": "P"
+        }
+      ],
+      "coachClass": "SL | GN",
+      "departureTime": "10:00 PM",
+      "departureDate": "28  Nov",
+      "departureStation": "\nManmad Jn (MMR)",
+      "arrivalTime": "12:10 AM",
+      "arrivalDate": "30  Nov",
+      "arrivalStation": "Gaya Jn (GAYA)",
+      "travelTime": "26h 10m"
+    },
+    {
+      "timestamp": "2025-11-16T16:29:32.762Z",
+      "pnr": "8639298965",
+      "trainNumber": "18610",
+      "trainName": "Ltt Ranchi Exp",
+      "chartStatus": "Chart Not Prepared",
+      "passengers": [
+        {
+          "number": "1",
+          "currentStatus": "RLWL--13WLRLGN/-/21",
+          "bookingStatus": "P"
+        }
+      ],
+      "coachClass": "SL | GN",
+      "departureTime": "10:00 PM",
+      "departureDate": "28  Nov",
+      "departureStation": "\nManmad Jn (MMR)",
+      "arrivalTime": "12:10 AM",
+      "arrivalDate": "30  Nov",
+      "arrivalStation": "Gaya Jn (GAYA)",
+      "travelTime": "26h 10m"
+    },
+    {
+      "timestamp": "2025-11-16T16:32:24.101Z",
+      "pnr": "8639298965",
+      "trainNumber": "18610",
+      "trainName": "Ltt Ranchi Exp",
+      "chartStatus": "Chart Not Prepared",
+      "passengers": [
+        {
+          "number": "1",
+          "currentStatus": "RLWL--13WLRLGN/-/21",
+          "bookingStatus": "P"
+        }
+      ],
+      "coachClass": "SL | GN",
+      "departureTime": "10:00 PM",
+      "departureDate": "28  Nov",
+      "departureStation": "\nManmad Jn (MMR)",
+      "arrivalTime": "12:10 AM",
+      "arrivalDate": "30  Nov",
+      "arrivalStation": "Gaya Jn (GAYA)",
+      "travelTime": "26h 10m"
+    },
+    {
+      "timestamp": "2025-11-16T16:34:00.135Z",
+      "pnr": "8639298965",
+      "trainNumber": "18610",
+      "trainName": "Ltt Ranchi Exp",
+      "chartStatus": "Chart Not Prepared",
+      "passengers": [
+        {
+          "number": "1",
+          "currentStatus": "RLWL--13WLRLGN/-/21",
+          "bookingStatus": "P"
+        }
+      ],
+      "coachClass": "SL | GN",
+      "departureTime": "10:00 PM",
+      "departureDate": "28  Nov",
+      "departureStation": "\nManmad Jn (MMR)",
+      "arrivalTime": "12:10 AM",
+      "arrivalDate": "30  Nov",
+      "arrivalStation": "Gaya Jn (GAYA)",
+      "travelTime": "26h 10m"
+    },
+    {
+      "timestamp": "2025-11-16T16:35:48.476Z",
+      "pnr": "8639298965",
+      "trainNumber": "18610",
+      "trainName": "Ltt Ranchi Exp",
+      "chartStatus": "Chart Not Prepared",
+      "passengers": [
+        {
+          "number": "1",
+          "currentStatus": "RLWL--13WLRLGN/-/21",
+          "bookingStatus": "P"
+        }
+      ],
+      "coachClass": "SL | GN",
+      "departureTime": "10:00 PM",
+      "departureDate": "28  Nov",
+      "departureStation": "\nManmad Jn (MMR)",
+      "arrivalTime": "12:10 AM",
+      "arrivalDate": "30  Nov",
+      "arrivalStation": "Gaya Jn (GAYA)",
+      "travelTime": "26h 10m"
+    },
+    {
+      "timestamp": "2025-11-16T16:37:51.084Z",
+      "pnr": "8639298965",
+      "trainNumber": "18610",
+      "trainName": "Ltt Ranchi Exp",
+      "chartStatus": "Chart Not Prepared",
+      "passengers": [
+        {
+          "number": "1",
+          "currentStatus": "RLWL--13WLRLGN/-/21",
+          "bookingStatus": "P"
+        }
+      ],
+      "coachClass": "SL | GN",
+      "departureTime": "10:00 PM",
+      "departureDate": "28  Nov",
+      "departureStation": "\nManmad Jn (MMR)",
+      "arrivalTime": "12:10 AM",
+      "arrivalDate": "30  Nov",
+      "arrivalStation": "Gaya Jn (GAYA)",
+      "travelTime": "26h 10m"
+    },
+    {
+      "timestamp": "2025-11-16T16:40:32.895Z",
+      "pnr": "8639298965",
+      "trainNumber": "18610",
+      "trainName": "Ltt Ranchi Exp",
+      "chartStatus": "Chart Not Prepared",
+      "passengers": [
+        {
+          "number": "1",
+          "currentStatus": "RLWL--13WLRLGN/-/21",
+          "bookingStatus": "P"
+        }
+      ],
+      "coachClass": "SL | GN",
+      "departureTime": "10:00 PM",
+      "departureDate": "28  Nov",
+      "departureStation": "\nManmad Jn (MMR)",
+      "arrivalTime": "12:10 AM",
+      "arrivalDate": "30  Nov",
+      "arrivalStation": "Gaya Jn (GAYA)",
+      "travelTime": "26h 10m"
+    },
+    {
+      "timestamp": "2025-11-16T16:45:46.931Z",
+      "pnr": "8639298965",
+      "trainNumber": "18610",
+      "trainName": null,
+      "chartStatus": "Chart Not Prepared",
+      "passengers": [
+        {
+          "number": "1",
+          "currentStatus": "RLWL-13",
+          "bookingStatus": "RLGN-21"
+        },
+        {
+          "number": "2",
+          "currentStatus": "RLWL-14",
+          "bookingStatus": "RLGN-22"
+        }
+      ]
+    },
+    {
+      "timestamp": "2025-11-16T16:55:17.374Z",
+      "pnr": "8639298965",
+      "trainNumber": "18610",
+      "trainName": "Ltt Ranchi Exp",
+      "chartStatus": "Chart Not Prepared",
+      "passengers": [
+        {
+          "number": "1",
+          "currentStatus": "RLWL-13",
+          "bookingStatus": "RLGN-21"
+        },
+        {
+          "number": "2",
+          "currentStatus": "RLWL-14",
+          "bookingStatus": "RLGN-22"
+        }
+      ],
+      "coachClass": "SL | GN",
+      "departureTime": "10:00 PM",
+      "departureDate": "28  Nov",
+      "departureStation": "\nManmad Jn (MMR)",
+      "arrivalTime": "12:10 AM",
+      "arrivalDate": "30  Nov",
+      "arrivalStation": "Gaya Jn (GAYA)",
+      "travelTime": "26h 10m"
+    },
+    {
+      "timestamp": "2025-11-16T16:58:02.425Z",
+      "pnr": "8639298965",
+      "trainNumber": "18610",
+      "trainName": "Ltt Ranchi Exp",
+      "chartStatus": "Chart Not Prepared",
+      "passengers": [
+        {
+          "number": "1",
+          "currentStatus": "RLWL-13",
+          "bookingStatus": "RLGN-21"
+        },
+        {
+          "number": "2",
+          "currentStatus": "RLWL-14",
+          "bookingStatus": "RLGN-22"
+        }
+      ],
+      "coachClass": "SL | GN",
+      "departureTime": "10:00 PM",
+      "departureDate": "28  Nov",
+      "departureStation": "\nManmad Jn (MMR)",
+      "arrivalTime": "12:10 AM",
+      "arrivalDate": "30  Nov",
+      "arrivalStation": "Gaya Jn (GAYA)",
+      "travelTime": "26h 10m"
+    },
+    {
+      "timestamp": "2025-11-16T16:59:22.168Z",
+      "pnr": "8639298965",
+      "trainNumber": "18610",
+      "trainName": "Ltt Ranchi Exp",
+      "chartStatus": null,
+      "passengers": [
+        {
+          "number": "1",
+          "currentStatus": "RLWL--13WLRLGN/-/21",
+          "bookingStatus": "P"
+        }
+      ],
+      "coachClass": "SL | GN",
+      "departureTime": "10:00 PM",
+      "departureDate": "28  Nov",
+      "departureStation": "\nManmad Jn (MMR)",
+      "arrivalTime": "12:10 AM",
+      "arrivalDate": "30  Nov",
+      "arrivalStation": "Gaya Jn (GAYA)",
+      "travelTime": "26h 10m"
+    },
+    {
+      "timestamp": "2025-11-16T17:01:19.185Z",
+      "pnr": "8639298965",
+      "trainNumber": "18610",
+      "trainName": "Ltt Ranchi Exp",
+      "chartStatus": "Chart Not Prepared",
+      "passengers": [
+        {
+          "number": "1",
+          "currentStatus": "RLWL-13",
+          "bookingStatus": "RLGN-21"
+        },
+        {
+          "number": "2",
+          "currentStatus": "RLWL-14",
+          "bookingStatus": "RLGN-22"
+        }
+      ],
+      "coachClass": "SL | GN",
+      "departureTime": "10:00 PM",
+      "departureDate": "28  Nov",
+      "departureStation": "\nManmad Jn (MMR)",
+      "arrivalTime": "12:10 AM",
+      "arrivalDate": "30  Nov",
+      "arrivalStation": "Gaya Jn (GAYA)",
+      "travelTime": "26h 10m"
+    },
+    {
+      "timestamp": "2025-11-16T17:12:14.945Z",
+      "pnr": "8639298965",
+      "trainNumber": "18610",
+      "trainName": "Ltt Ranchi Exp",
+      "chartStatus": "Chart Not Prepared",
+      "passengers": [
+        {
+          "number": "1",
+          "currentStatus": "RLWL-13",
+          "bookingStatus": "RLGN-21"
+        },
+        {
+          "number": "2",
+          "currentStatus": "RLWL-14",
+          "bookingStatus": "RLGN-22"
+        }
+      ],
+      "coachClass": "SL | GN",
+      "departureTime": "10:00 PM",
+      "departureDate": "28  Nov",
+      "departureStation": "\nManmad Jn (MMR)",
+      "arrivalTime": "12:10 AM",
+      "arrivalDate": "30  Nov",
+      "arrivalStation": "Gaya Jn (GAYA)",
+      "travelTime": "26h 10m"
+    },
+    {
+      "timestamp": "2025-11-16T17:18:20.281Z",
+      "pnr": "8639298965",
+      "trainNumber": "18610",
+      "trainName": "Ltt Ranchi Exp",
+      "chartStatus": "Chart Not Prepared",
+      "passengers": [
+        {
+          "number": "1",
+          "currentStatus": "RLWL-13",
+          "bookingStatus": "RLGN-21"
+        },
+        {
+          "number": "2",
+          "currentStatus": "RLWL-14",
+          "bookingStatus": "RLGN-22"
+        }
+      ],
+      "coachClass": "SL | GN",
+      "departureTime": "10:00 PM",
+      "departureDate": "28  Nov",
+      "departureStation": "\nManmad Jn (MMR)",
+      "arrivalTime": "12:10 AM",
+      "arrivalDate": "30  Nov",
+      "arrivalStation": "Gaya Jn (GAYA)",
+      "travelTime": "26h 10m"
+    },
+    {
+      "timestamp": "2025-11-16T17:23:14.599Z",
+      "pnr": "8639298965",
+      "trainNumber": "18610",
+      "trainName": "Ltt Ranchi Exp",
+      "chartStatus": "Chart Not Prepared",
+      "passengers": [
+        {
+          "number": "1",
+          "currentStatus": "RLWL-13",
+          "bookingStatus": "RLGN-21"
+        },
+        {
+          "number": "2",
+          "currentStatus": "RLWL-14",
+          "bookingStatus": "RLGN-22"
+        }
+      ],
+      "coachClass": "SL | GN",
+      "departureTime": "10:00 PM",
+      "departureDate": "28  Nov",
+      "departureStation": "\nManmad Jn (MMR)",
+      "arrivalTime": "12:10 AM",
+      "arrivalDate": "30  Nov",
+      "arrivalStation": "Gaya Jn (GAYA)",
+      "travelTime": "26h 10m"
+    },
+    {
+      "timestamp": "2025-11-16T17:25:57.306Z",
+      "pnr": "8639298965",
+      "trainNumber": "18610",
+      "trainName": "Ltt Ranchi Exp",
+      "chartStatus": "Chart Not Prepared",
+      "passengers": [
+        {
+          "number": "1",
+          "currentStatus": "RLWL-13",
+          "bookingStatus": "RLGN-21"
+        },
+        {
+          "number": "2",
+          "currentStatus": "RLWL-14",
+          "bookingStatus": "RLGN-22"
+        }
+      ],
+      "coachClass": "SL | GN",
+      "departureTime": "10:00 PM",
+      "departureDate": "28  Nov",
+      "departureStation": "\nManmad Jn (MMR)",
+      "arrivalTime": "12:10 AM",
+      "arrivalDate": "30  Nov",
+      "arrivalStation": "Gaya Jn (GAYA)",
+      "travelTime": "26h 10m"
+    },
+    {
+      "timestamp": "2025-11-16T17:29:07.101Z",
+      "pnr": "8639298965",
+      "trainNumber": "18610",
+      "trainName": "Ltt Ranchi Exp",
+      "chartStatus": "Chart Not Prepared",
+      "passengers": [
+        {
+          "number": "1",
+          "currentStatus": "RLWL-13",
+          "bookingStatus": "RLGN-21"
+        },
+        {
+          "number": "2",
+          "currentStatus": "RLWL-14",
+          "bookingStatus": "RLGN-22"
+        }
+      ],
+      "coachClass": "SL | GN",
+      "departureTime": "10:00 PM",
+      "departureDate": "28  Nov",
+      "departureStation": "\nManmad Jn (MMR)",
+      "arrivalTime": "12:10 AM",
+      "arrivalDate": "30  Nov",
+      "arrivalStation": "Gaya Jn (GAYA)",
+      "travelTime": "26h 10m"
+    },
+    {
+      "timestamp": "2025-11-16T17:32:12.115Z",
+      "pnr": "8639298965",
+      "trainNumber": "18610",
+      "trainName": "Hide Ltt Ranchi Exp",
+      "chartStatus": "Chart Not Prepared",
+      "passengers": [
+        {
+          "number": "1",
+          "currentStatus": "RLWL-13",
+          "bookingStatus": "RLGN-21"
+        },
+        {
+          "number": "2",
+          "currentStatus": "RLWL-14",
+          "bookingStatus": "RLGN-22"
+        },
+        {
+          "number": "3",
+          "currentStatus": "RLWL-15",
+          "bookingStatus": "RLGN-23"
+        },
+        {
+          "number": "4",
+          "currentStatus": "RLWL-16",
+          "bookingStatus": "RLGN-24"
+        }
+      ],
+      "coachClass": "SL | GN",
+      "departureTime": "10:00 PM",
+      "departureDate": "28  Nov",
+      "departureStation": "\nManmad Jn (MMR)",
+      "arrivalTime": "12:10 AM",
+      "arrivalDate": "30  Nov",
+      "arrivalStation": "Gaya Jn (GAYA)",
+      "travelTime": "26h 10m"
+    },
+    {
+      "timestamp": "2025-11-16T17:36:12.913Z",
+      "pnr": "8639298965",
+      "trainNumber": "18610",
+      "trainName": "Hide Ltt Ranchi Exp",
+      "chartStatus": "Chart Not Prepared",
+      "passengers": [
+        {
+          "number": "1",
+          "currentStatus": "RLWL-13",
+          "bookingStatus": "RLGN-21"
+        },
+        {
+          "number": "2",
+          "currentStatus": "RLWL-14",
+          "bookingStatus": "RLGN-22"
+        },
+        {
+          "number": "3",
+          "currentStatus": "RLWL-15",
+          "bookingStatus": "RLGN-23"
+        },
+        {
+          "number": "4",
+          "currentStatus": "RLWL-16",
+          "bookingStatus": "RLGN-24"
+        }
+      ],
+      "coachClass": "SL | GN",
+      "departureTime": "10:00 PM",
+      "departureDate": "28  Nov",
+      "departureStation": "\nManmad Jn (MMR)",
+      "arrivalTime": "12:10 AM",
+      "arrivalDate": "30  Nov",
+      "arrivalStation": "Gaya Jn (GAYA)",
+      "travelTime": "26h 10m"
+    },
+    {
+      "timestamp": "2025-11-16T17:40:50.106Z",
+      "pnr": "8639298965",
+      "trainNumber": "18610",
+      "trainName": "Ltt Ranchi Exp",
+      "chartStatus": "Chart Not Prepared",
+      "passengers": [
+        {
+          "number": "1",
+          "currentStatus": "RLWL-13",
+          "bookingStatus": "RLGN-21"
+        },
+        {
+          "number": "2",
+          "currentStatus": "RLWL-14",
+          "bookingStatus": "RLGN-22"
+        },
+        {
+          "number": "3",
+          "currentStatus": "RLWL-15",
+          "bookingStatus": "RLGN-23"
+        },
+        {
+          "number": "4",
+          "currentStatus": "RLWL-16",
+          "bookingStatus": "RLGN-24"
+        }
+      ],
+      "coachClass": "SL | GN",
+      "departureTime": "10:00 PM",
+      "departureDate": "28  Nov",
+      "departureStation": "\nManmad Jn (MMR)",
+      "arrivalTime": "12:10 AM",
+      "arrivalDate": "30  Nov",
+      "arrivalStation": "Gaya Jn (GAYA)",
+      "travelTime": "26h 10m"
+    },
+    {
+      "timestamp": "2025-11-16T17:44:31.256Z",
+      "pnr": "8639298965",
+      "trainNumber": "18610",
+      "trainName": "Ltt Ranchi Exp",
+      "chartStatus": "Chart Not Prepared",
+      "passengers": [
+        {
+          "number": "1",
+          "currentStatus": "RLWL-13",
+          "bookingStatus": "RLGN-21"
+        },
+        {
+          "number": "2",
+          "currentStatus": "RLWL-14",
+          "bookingStatus": "RLGN-22"
+        },
+        {
+          "number": "3",
+          "currentStatus": "RLWL-15",
+          "bookingStatus": "RLGN-23"
+        },
+        {
+          "number": "4",
+          "currentStatus": "RLWL-16",
+          "bookingStatus": "RLGN-24"
+        }
+      ],
+      "coachClass": "SL | GN",
+      "departureTime": "10:00 PM",
+      "departureDate": "28  Nov",
+      "departureStation": "\nManmad Jn (MMR)",
+      "arrivalTime": "12:10 AM",
+      "arrivalDate": "30  Nov",
+      "arrivalStation": "Gaya Jn (GAYA)",
+      "travelTime": "26h 10m"
+    },
+    {
+      "timestamp": "2025-11-16T17:49:37.842Z",
+      "pnr": "8639298965",
+      "trainNumber": "18610",
+      "trainName": "Ltt Ranchi Exp",
+      "chartStatus": "Chart Not Prepared",
+      "passengers": [
+        {
+          "number": "1",
+          "currentStatus": "RLWL-13",
+          "bookingStatus": "RLGN-21"
+        },
+        {
+          "number": "2",
+          "currentStatus": "RLWL-14",
+          "bookingStatus": "RLGN-22"
+        },
+        {
+          "number": "3",
+          "currentStatus": "RLWL-15",
+          "bookingStatus": "RLGN-23"
+        },
+        {
+          "number": "4",
+          "currentStatus": "RLWL-16",
+          "bookingStatus": "RLGN-24"
+        }
+      ],
+      "coachClass": "SL | GN",
+      "departureTime": "10:00 PM",
+      "departureDate": "28  Nov",
+      "departureStation": "\nManmad Jn (MMR)",
+      "arrivalTime": "12:10 AM",
+      "arrivalDate": "30  Nov",
+      "arrivalStation": "Gaya Jn (GAYA)",
+      "travelTime": "26h 10m"
+    },
+    {
+      "timestamp": "2025-11-16T17:50:42.298Z",
+      "pnr": "8639298965",
+      "trainNumber": "18610",
+      "trainName": "Ltt Ranchi Exp",
+      "chartStatus": "Chart Not Prepared",
+      "passengers": [
+        {
+          "number": "1",
+          "currentStatus": "RLWL-13",
+          "bookingStatus": "RLGN-21"
+        },
+        {
+          "number": "2",
+          "currentStatus": "RLWL-14",
+          "bookingStatus": "RLGN-22"
+        },
+        {
+          "number": "3",
+          "currentStatus": "RLWL-15",
+          "bookingStatus": "RLGN-23"
+        },
+        {
+          "number": "4",
+          "currentStatus": "RLWL-16",
+          "bookingStatus": "RLGN-24"
+        }
+      ],
+      "coachClass": "SL | GN",
+      "departureTime": "10:00 PM",
+      "departureDate": "28  Nov",
+      "departureStation": "\nManmad Jn (MMR)",
+      "arrivalTime": "12:10 AM",
+      "arrivalDate": "30  Nov",
+      "arrivalStation": "Gaya Jn (GAYA)",
+      "travelTime": "26h 10m"
+    },
+    {
+      "timestamp": "2025-11-16T17:53:06.001Z",
+      "pnr": "8640105849",
+      "trainNumber": "12141",
+      "trainName": "Patliputra Exp",
+      "chartStatus": "Chart Not Prepared",
+      "passengers": [
+        {
+          "number": "1",
+          "currentStatus": "CNF",
+          "bookingStatus": "Not found"
+        }
+      ],
+      "coachClass": "SL | GN",
+      "departureTime": "11:35 PM",
+      "departureDate": "24  Dec",
+      "departureStation": "\nManmad Jn (MMR)",
+      "arrivalTime": "03:50 AM",
+      "arrivalDate": "26  Dec",
+      "arrivalStation": "Patliputra (PPTA)",
+      "travelTime": "24h 5m"
+    },
+    {
+      "timestamp": "2025-11-16T17:54:13.336Z",
+      "pnr": "8640105849",
+      "trainNumber": "12141",
+      "trainName": "Patliputra Exp",
+      "chartStatus": "Chart Not Prepared",
+      "passengers": [
+        {
+          "number": "1",
+          "currentStatus": "CNF",
+          "bookingStatus": "Not found"
+        }
+      ],
+      "coachClass": "SL | GN",
+      "departureTime": "11:35 PM",
+      "departureDate": "24  Dec",
+      "departureStation": "\nManmad Jn (MMR)",
+      "arrivalTime": "03:50 AM",
+      "arrivalDate": "26  Dec",
+      "arrivalStation": "Patliputra (PPTA)",
+      "travelTime": "24h 5m"
+    },
+    {
+      "timestamp": "2025-11-18T13:39:50.725Z",
+      "pnr": "8640105849",
+      "trainNumber": "12141",
+      "trainName": "Patliputra Exp",
+      "chartStatus": "Chart Not Prepared",
+      "passengers": [
+        {
+          "number": "1",
+          "currentStatus": "CNF",
+          "bookingStatus": "Not found"
+        }
+      ],
+      "coachClass": "SL | GN",
+      "departureTime": "11:35 PM",
+      "departureDate": "24  Dec",
+      "departureStation": "\nManmad Jn (MMR)",
+      "arrivalTime": "03:50 AM",
+      "arrivalDate": "26  Dec",
+      "arrivalStation": "Patliputra (PPTA)",
+      "travelTime": "24h 5m"
+    },
+    {
+      "timestamp": "2025-11-18T13:42:19.616Z",
+      "pnr": "8639298965",
+      "trainNumber": "18610",
+      "trainName": "Ltt Ranchi Exp",
+      "chartStatus": "Chart Not Prepared",
+      "passengers": [
+        {
+          "number": "1",
+          "currentStatus": "RLWL-13",
+          "bookingStatus": "RLGN-21"
+        },
+        {
+          "number": "2",
+          "currentStatus": "RLWL-14",
+          "bookingStatus": "RLGN-22"
+        },
+        {
+          "number": "3",
+          "currentStatus": "RLWL-15",
+          "bookingStatus": "RLGN-23"
+        },
+        {
+          "number": "4",
+          "currentStatus": "RLWL-16",
+          "bookingStatus": "RLGN-24"
+        }
+      ],
+      "coachClass": "SL | GN",
+      "departureTime": "10:00 PM",
+      "departureDate": "28  Nov",
+      "departureStation": "\nManmad Jn (MMR)",
+      "arrivalTime": "12:10 AM",
+      "arrivalDate": "30  Nov",
+      "arrivalStation": "Gaya Jn (GAYA)",
+      "travelTime": "26h 10m"
+    },
+    {
+      "timestamp": "2025-11-18T13:43:12.552Z",
+      "pnr": "8639298965",
+      "trainNumber": "18610",
+      "trainName": "Ltt Ranchi Exp",
+      "chartStatus": "Chart Not Prepared",
+      "passengers": [
+        {
+          "number": "1",
+          "currentStatus": "RLWL-13",
+          "bookingStatus": "RLGN-21"
+        },
+        {
+          "number": "2",
+          "currentStatus": "RLWL-14",
+          "bookingStatus": "RLGN-22"
+        },
+        {
+          "number": "3",
+          "currentStatus": "RLWL-15",
+          "bookingStatus": "RLGN-23"
+        },
+        {
+          "number": "4",
+          "currentStatus": "RLWL-16",
+          "bookingStatus": "RLGN-24"
+        }
+      ],
+      "coachClass": "SL | GN",
+      "departureTime": "10:00 PM",
+      "departureDate": "28  Nov",
+      "departureStation": "\nManmad Jn (MMR)",
+      "arrivalTime": "12:10 AM",
+      "arrivalDate": "30  Nov",
+      "arrivalStation": "Gaya Jn (GAYA)",
+      "travelTime": "26h 10m"
+    },
+    {
+      "timestamp": "2025-11-18T13:53:02.314Z",
+      "pnr": "8639298965",
+      "trainNumber": "18610",
+      "trainName": "Ltt Ranchi Exp",
+      "chartStatus": "Chart Not Prepared",
+      "passengers": [
+        {
+          "number": "1",
+          "currentStatus": "RLWL-13",
+          "bookingStatus": "RLGN-21"
+        },
+        {
+          "number": "2",
+          "currentStatus": "RLWL-14",
+          "bookingStatus": "RLGN-22"
+        },
+        {
+          "number": "3",
+          "currentStatus": "RLWL-15",
+          "bookingStatus": "RLGN-23"
+        },
+        {
+          "number": "4",
+          "currentStatus": "RLWL-16",
+          "bookingStatus": "RLGN-24"
+        }
+      ],
+      "coachClass": "SL | GN",
+      "departureTime": "10:00 PM",
+      "departureDate": "28  Nov",
+      "departureStation": "\nManmad Jn (MMR)",
+      "arrivalTime": "12:10 AM",
+      "arrivalDate": "30  Nov",
+      "arrivalStation": "Gaya Jn (GAYA)",
+      "travelTime": "26h 10m"
+    },
+    {
+      "timestamp": "2025-11-18T15:04:20.471Z",
+      "pnr": null,
+      "trainNumber": "18610",
+      "trainName": "Ltt Ranchi Exp",
+      "chartStatus": "Chart Not Prepared",
+      "passengers": [
+        {
+          "number": "1",
+          "currentStatus": "Not found",
+          "bookingStatus": "Not found"
+        },
+        {
+          "number": "2",
+          "currentStatus": "Not found",
+          "bookingStatus": "Not found"
+        },
+        {
+          "number": "3",
+          "currentStatus": "Not found",
+          "bookingStatus": "Not found"
+        },
+        {
+          "number": "4",
+          "currentStatus": "Not found",
+          "bookingStatus": "Not found"
+        }
+      ],
+      "coachClass": null,
+      "departureTime": "10:00 PM",
+      "departureDate": "28  Nov",
+      "departureStation": "PNR",
+      "arrivalTime": "12:10 AM",
+      "arrivalDate": "30  Nov",
+      "arrivalStation": "LIVE",
+      "travelTime": "26h 10m"
+    },
+    {
+      "timestamp": "2025-11-18T15:15:45.814Z",
+      "pnr": "8639298965",
+      "trainNumber": "86392",
+      "trainName": "more passengers\nTrain Details\nLtt Ranchi Exp",
+      "chartStatus": "Chart Not Prepared",
+      "passengers": [
+        {
+          "number": "1",
+          "currentStatus": "RLWL-13",
+          "bookingStatus": "RLGN-21"
+        },
+        {
+          "number": "2",
+          "currentStatus": "RLWL-14",
+          "bookingStatus": "RLGN-22"
+        }
+      ],
+      "coachClass": "GN",
+      "departureTime": "10:00 PM",
+      "departureDate": "28  Nov",
+      "departureStation": null,
+      "arrivalTime": "12:10 AM",
+      "arrivalDate": "30  Nov",
+      "arrivalStation": null,
+      "travelTime": "26h 10m"
+    },
+    {
+      "timestamp": "2025-11-18T15:20:36.439Z",
+      "pnr": "8639298965",
+      "trainNumber": "86392",
+      "trainName": "more passengers\nTrain Details\nLtt Ranchi Exp",
+      "chartStatus": "Chart Not Prepared",
+      "passengers": [
+        {
+          "number": "1",
+          "currentStatus": "RLWL-13",
+          "bookingStatus": "RLGN-21"
+        },
+        {
+          "number": "2",
+          "currentStatus": "RLWL-14",
+          "bookingStatus": "RLGN-22"
+        }
+      ],
+      "coachClass": "GN",
+      "departureTime": "10:00 PM",
+      "departureDate": "28  Nov",
+      "departureStation": null,
+      "arrivalTime": "12:10 AM",
+      "arrivalDate": "30  Nov",
+      "arrivalStation": null,
+      "travelTime": "26h 10m"
+    },
+    {
+      "timestamp": "2025-11-18T15:50:46.517Z",
+      "pnr": "8639298965",
+      "trainNumber": "18610",
+      "trainName": "Ltt Ranchi Exp",
+      "chartStatus": "Chart Not Prepared",
+      "passengers": [
+        {
+          "number": "1",
+          "currentStatus": "RLWL-13",
+          "bookingStatus": "RLGN-21"
+        },
+        {
+          "number": "2",
+          "currentStatus": "RLWL-14",
+          "bookingStatus": "RLGN-22"
+        },
+        {
+          "number": "3",
+          "currentStatus": "RLWL-15",
+          "bookingStatus": "RLGN-23"
+        },
+        {
+          "number": "4",
+          "currentStatus": "RLWL-16",
+          "bookingStatus": "RLGN-24"
+        }
+      ],
+      "coachClass": "SL | GN",
+      "departureTime": "10:00 PM",
+      "departureDate": "28  Nov",
+      "departureStation": "\nManmad Jn (MMR)",
+      "arrivalTime": "12:10 AM",
+      "arrivalDate": "30  Nov",
+      "arrivalStation": "Gaya Jn (GAYA)",
+      "travelTime": "26h 10m"
+    },
+    {
+      "timestamp": "2025-11-18T15:52:03.165Z",
+      "pnr": null,
+      "trainNumber": "18610",
+      "trainName": "Ltt",
+      "chartStatus": "Chart Not Prepared",
+      "passengers": [
+        {
+          "number": "1",
+          "currentStatus": "Not found",
+          "bookingStatus": "Not found"
+        },
+        {
+          "number": "2",
+          "currentStatus": "Not found",
+          "bookingStatus": "Not found"
+        },
+        {
+          "number": "3",
+          "currentStatus": "Not found",
+          "bookingStatus": "Not found"
+        },
+        {
+          "number": "4",
+          "currentStatus": "Not found",
+          "bookingStatus": "Not found"
+        }
+      ],
+      "coachClass": null,
+      "departureTime": "10:00 PM",
+      "departureDate": "28  Nov",
+      "departureStation": "PNR",
+      "arrivalTime": "12:10 AM",
+      "arrivalDate": "30  Nov",
+      "arrivalStation": "LIVE",
+      "travelTime": "26h 10m"
+    },
+    {
+      "timestamp": "2025-11-19T14:20:09.361Z",
+      "pnr": null,
+      "trainNumber": "18610",
+      "trainName": "Ltt",
+      "chartStatus": "Chart Not Prepared",
+      "passengers": [
+        {
+          "number": "1",
+          "currentStatus": "Not found",
+          "bookingStatus": "Not found"
+        },
+        {
+          "number": "2",
+          "currentStatus": "Not found",
+          "bookingStatus": "Not found"
+        },
+        {
+          "number": "3",
+          "currentStatus": "Not found",
+          "bookingStatus": "Not found"
+        },
+        {
+          "number": "4",
+          "currentStatus": "Not found",
+          "bookingStatus": "Not found"
+        }
+      ],
+      "coachClass": null,
+      "departureTime": "10:00 PM",
+      "departureDate": "28  Nov",
+      "departureStation": "PNR",
+      "arrivalTime": "12:10 AM",
+      "arrivalDate": "30  Nov",
+      "arrivalStation": "LIVE",
+      "travelTime": "26h 10m"
+    },
+    {
+      "timestamp": "2025-11-19T14:21:22.559Z",
+      "pnr": null,
+      "trainNumber": "18610",
+      "trainName": "Ltt",
+      "chartStatus": "Chart Not Prepared",
+      "passengers": [
+        {
+          "number": "1",
+          "currentStatus": "Not found",
+          "bookingStatus": "Not found"
+        },
+        {
+          "number": "2",
+          "currentStatus": "Not found",
+          "bookingStatus": "Not found"
+        },
+        {
+          "number": "3",
+          "currentStatus": "Not found",
+          "bookingStatus": "Not found"
+        },
+        {
+          "number": "4",
+          "currentStatus": "Not found",
+          "bookingStatus": "Not found"
+        }
+      ],
+      "coachClass": null,
+      "departureTime": "10:00 PM",
+      "departureDate": "28  Nov",
+      "departureStation": "PNR",
+      "arrivalTime": "12:10 AM",
+      "arrivalDate": "30  Nov",
+      "arrivalStation": "LIVE",
+      "travelTime": "26h 10m"
+    },
+    {
+      "timestamp": "2025-11-19T14:27:08.571Z",
+      "pnr": "8639298965",
+      "trainNumber": "18610",
+      "trainName": "Ltt Ranchi Exp",
+      "chartStatus": "Chart Not Prepared",
+      "passengers": [
+        {
+          "number": "1",
+          "currentStatus": "RLWL-13",
+          "bookingStatus": "RLGN-21"
+        },
+        {
+          "number": "2",
+          "currentStatus": "RLWL-14",
+          "bookingStatus": "RLGN-22"
+        },
+        {
+          "number": "3",
+          "currentStatus": "RLWL-15",
+          "bookingStatus": "RLGN-23"
+        },
+        {
+          "number": "4",
+          "currentStatus": "RLWL-16",
+          "bookingStatus": "RLGN-24"
+        }
+      ],
+      "coachClass": "SL | GN",
+      "departureTime": "10:00 PM",
+      "departureDate": "28  Nov",
+      "departureStation": "\nManmad Jn (MMR)",
+      "arrivalTime": "12:10 AM",
+      "arrivalDate": "30  Nov",
+      "arrivalStation": "Gaya Jn (GAYA)",
+      "travelTime": "26h 10m"
+    },
+    {
+      "timestamp": "2025-11-19T14:37:56.093Z",
+      "pnr": "8639298965",
+      "trainNumber": "18610",
+      "trainName": "Ltt Ranchi Exp",
+      "chartStatus": "Chart Not Prepared",
+      "passengers": [
+        {
+          "number": "1",
+          "currentStatus": "RLWL-13",
+          "bookingStatus": "RLGN-21"
+        },
+        {
+          "number": "2",
+          "currentStatus": "RLWL-14",
+          "bookingStatus": "RLGN-22"
+        },
+        {
+          "number": "3",
+          "currentStatus": "RLWL-15",
+          "bookingStatus": "RLGN-23"
+        },
+        {
+          "number": "4",
+          "currentStatus": "RLWL-16",
+          "bookingStatus": "RLGN-24"
+        }
+      ],
+      "coachClass": "SL | GN",
+      "departureTime": "10:00 PM",
+      "departureDate": "28  Nov",
+      "departureStation": "\nManmad Jn (MMR)",
+      "arrivalTime": "12:10 AM",
+      "arrivalDate": "30  Nov",
+      "arrivalStation": "Gaya Jn (GAYA)",
+      "travelTime": "26h 10m"
+    },
+    {
+      "timestamp": "2025-11-19T14:38:59.276Z",
+      "pnr": "8639298965",
+      "trainNumber": "18610",
+      "trainName": "Ltt Ranchi Exp",
+      "chartStatus": "Chart Not Prepared",
+      "passengers": [
+        {
+          "number": "1",
+          "currentStatus": "RLWL-13",
+          "bookingStatus": "RLGN-21"
+        },
+        {
+          "number": "2",
+          "currentStatus": "RLWL-14",
+          "bookingStatus": "RLGN-22"
+        },
+        {
+          "number": "3",
+          "currentStatus": "RLWL-15",
+          "bookingStatus": "RLGN-23"
+        },
+        {
+          "number": "4",
+          "currentStatus": "RLWL-16",
+          "bookingStatus": "RLGN-24"
+        }
+      ],
+      "coachClass": "SL | GN",
+      "departureTime": "10:00 PM",
+      "departureDate": "28  Nov",
+      "departureStation": "\nManmad Jn (MMR)",
+      "arrivalTime": "12:10 AM",
+      "arrivalDate": "30  Nov",
+      "arrivalStation": "Gaya Jn (GAYA)",
+      "travelTime": "26h 10m"
+    },
+    {
+      "timestamp": "2025-11-19T15:40:50.252Z",
+      "pnr": "8639298965",
+      "trainNumber": "18610",
+      "trainName": "Ltt Ranchi Exp",
+      "chartStatus": null,
+      "passengers": [
+        {
+          "number": "1",
+          "currentStatus": "RLWL-13",
+          "bookingStatus": "Not found"
+        },
+        {
+          "number": "2",
+          "currentStatus": "RLWL-14",
+          "bookingStatus": "Not found"
+        },
+        {
+          "number": "3",
+          "currentStatus": "RLWL-15",
+          "bookingStatus": "Not found"
+        },
+        {
+          "number": "4",
+          "currentStatus": "RLWL-16",
+          "bookingStatus": "Not found"
+        }
+      ],
+      "coachClass": "SL | GN",
+      "departureTime": "10:00 PM",
+      "departureDate": "28  Nov",
+      "departureStation": null,
+      "arrivalTime": "12:10 AM",
+      "arrivalDate": "30  Nov",
+      "arrivalStation": null,
+      "travelTime": null
+    },
+    {
+      "timestamp": "2025-11-19T16:05:00.944Z",
+      "pnr": "8639298965",
+      "trainNumber": "18610",
+      "trainName": "Ltt Ranchi Exp",
+      "chartStatus": null,
+      "passengers": [
+        {
+          "number": "1",
+          "currentStatus": "RLWL-13",
+          "bookingStatus": "Not found"
+        },
+        {
+          "number": "2",
+          "currentStatus": "RLWL-14",
+          "bookingStatus": "Not found"
+        },
+        {
+          "number": "3",
+          "currentStatus": "RLWL-15",
+          "bookingStatus": "Not found"
+        },
+        {
+          "number": "4",
+          "currentStatus": "RLWL-16",
+          "bookingStatus": "Not found"
+        }
+      ],
+      "coachClass": "SL | GN",
+      "departureTime": "10:00 PM",
+      "departureDate": "28  Nov",
+      "departureStation": null,
+      "arrivalTime": "12:10 AM",
+      "arrivalDate": "30  Nov",
+      "arrivalStation": null,
+      "travelTime": null
+    },
+    {
+      "timestamp": "2025-11-19T16:31:00.502Z",
+      "pnr": "8639298965",
+      "trainNumber": "18610",
+      "trainName": "Ltt Ranchi Exp",
+      "chartStatus": null,
+      "passengers": [
+        {
+          "number": "1",
+          "currentStatus": "RLWL-13",
+          "bookingStatus": "Not found"
+        },
+        {
+          "number": "2",
+          "currentStatus": "RLWL-14",
+          "bookingStatus": "Not found"
+        },
+        {
+          "number": "3",
+          "currentStatus": "RLWL-15",
+          "bookingStatus": "Not found"
+        },
+        {
+          "number": "4",
+          "currentStatus": "RLWL-16",
+          "bookingStatus": "Not found"
+        }
+      ],
+      "coachClass": "SL | GN",
+      "departureTime": "10:00 PM",
+      "departureDate": "28  Nov",
+      "departureStation": null,
+      "arrivalTime": "12:10 AM",
+      "arrivalDate": "30  Nov",
+      "arrivalStation": null,
+      "travelTime": null
+    },
+    {
+      "timestamp": "2025-11-19T16:33:29.522Z",
+      "pnr": "8639298965",
+      "trainNumber": "18610",
+      "trainName": "Ltt Ranchi Exp",
+      "chartStatus": null,
+      "passengers": [
+        {
+          "number": "1",
+          "currentStatus": "RLWL-13",
+          "bookingStatus": "Not found"
+        },
+        {
+          "number": "2",
+          "currentStatus": "RLWL-14",
+          "bookingStatus": "Not found"
+        },
+        {
+          "number": "3",
+          "currentStatus": "RLWL-15",
+          "bookingStatus": "Not found"
+        },
+        {
+          "number": "4",
+          "currentStatus": "RLWL-16",
+          "bookingStatus": "Not found"
+        }
+      ],
+      "coachClass": "SL | GN",
+      "departureTime": "10:00 PM",
+      "departureDate": "28  Nov",
+      "departureStation": null,
+      "arrivalTime": "12:10 AM",
+      "arrivalDate": "30  Nov",
+      "arrivalStation": null,
+      "travelTime": null
+    },
+    {
+      "timestamp": "2025-11-19T16:34:32.807Z",
+      "pnr": "8639298965",
+      "trainNumber": "18610",
+      "trainName": "Ltt Ranchi Exp",
+      "chartStatus": null,
+      "passengers": [
+        {
+          "number": "1",
+          "currentStatus": "RLWL-13",
+          "bookingStatus": "Not found"
+        },
+        {
+          "number": "2",
+          "currentStatus": "RLWL-14",
+          "bookingStatus": "Not found"
+        },
+        {
+          "number": "3",
+          "currentStatus": "RLWL-15",
+          "bookingStatus": "Not found"
+        },
+        {
+          "number": "4",
+          "currentStatus": "RLWL-16",
+          "bookingStatus": "Not found"
+        }
+      ],
+      "coachClass": "SL | GN",
+      "departureTime": "10:00 PM",
+      "departureDate": "28  Nov",
+      "departureStation": null,
+      "arrivalTime": "12:10 AM",
+      "arrivalDate": "30  Nov",
+      "arrivalStation": null,
+      "travelTime": null
+    },
+    {
+      "timestamp": "2025-11-19T16:42:13.640Z",
+      "pnr": "8639298965",
+      "trainNumber": "18610",
+      "trainName": "Ltt Ranchi Exp",
+      "chartStatus": null,
+      "passengers": [
+        {
+          "number": "1",
+          "currentStatus": "RLWL-13",
+          "bookingStatus": "Not found"
+        },
+        {
+          "number": "2",
+          "currentStatus": "RLWL-14",
+          "bookingStatus": "Not found"
+        },
+        {
+          "number": "3",
+          "currentStatus": "RLWL-15",
+          "bookingStatus": "Not found"
+        },
+        {
+          "number": "4",
+          "currentStatus": "RLWL-16",
+          "bookingStatus": "Not found"
+        }
+      ],
+      "coachClass": "SL | GN",
+      "departureTime": "10:00 PM",
+      "departureDate": "28  Nov",
+      "departureStation": null,
+      "arrivalTime": "12:10 AM",
+      "arrivalDate": "30  Nov",
+      "arrivalStation": null,
+      "travelTime": null
+    },
+    {
+      "timestamp": "2025-11-19T16:46:36.500Z",
+      "pnr": "8639298965",
+      "trainNumber": "18610",
+      "trainName": "Ltt Ranchi Exp",
+      "chartStatus": null,
+      "passengers": [
+        {
+          "number": "1",
+          "currentStatus": "RLWL-13",
+          "bookingStatus": "Not found"
+        },
+        {
+          "number": "2",
+          "currentStatus": "RLWL-14",
+          "bookingStatus": "Not found"
+        },
+        {
+          "number": "3",
+          "currentStatus": "RLWL-15",
+          "bookingStatus": "Not found"
+        },
+        {
+          "number": "4",
+          "currentStatus": "RLWL-16",
+          "bookingStatus": "Not found"
+        }
+      ],
+      "coachClass": "SL | GN",
+      "departureTime": "10:00 PM",
+      "departureDate": "28  Nov",
+      "departureStation": null,
+      "arrivalTime": "12:10 AM",
+      "arrivalDate": "30  Nov",
+      "arrivalStation": null,
+      "travelTime": null
+    },
+    {
+      "timestamp": "2025-11-26T15:00:30.816Z",
+      "pnr": "8639298965",
+      "trainNumber": "18610",
+      "trainName": "Ltt Ranchi Exp",
+      "chartStatus": null,
+      "passengers": [
+        {
+          "number": "1",
+          "currentStatus": "RLWL-10",
+          "bookingStatus": "Not found"
+        },
+        {
+          "number": "2",
+          "currentStatus": "RLWL-11",
+          "bookingStatus": "Not found"
+        },
+        {
+          "number": "3",
+          "currentStatus": "RLWL-12",
+          "bookingStatus": "Not found"
+        },
+        {
+          "number": "4",
+          "currentStatus": "RLWL-13",
+          "bookingStatus": "Not found"
+        }
+      ],
+      "coachClass": "SL | GN",
+      "departureTime": "10:00 PM",
+      "departureDate": "28  Nov",
+      "departureStation": null,
+      "arrivalTime": "12:10 AM",
+      "arrivalDate": "30  Nov",
+      "arrivalStation": null,
+      "travelTime": null
+    }
+  ],
+  "lastStatus": {
+    "timestamp": "2025-11-26T15:00:30.816Z",
+    "pnr": "8639298965",
+    "trainNumber": "18610",
+    "trainName": "Ltt Ranchi Exp",
+    "chartStatus": null,
+    "passengers": [
+      {
+        "number": "1",
+        "currentStatus": "RLWL-10",
+        "bookingStatus": "Not found"
+      },
+      {
+        "number": "2",
+        "currentStatus": "RLWL-11",
+        "bookingStatus": "Not found"
+      },
+      {
+        "number": "3",
+        "currentStatus": "RLWL-12",
+        "bookingStatus": "Not found"
+      },
+      {
+        "number": "4",
+        "currentStatus": "RLWL-13",
+        "bookingStatus": "Not found"
+      }
+    ],
+    "coachClass": "SL | GN",
+    "departureTime": "10:00 PM",
+    "departureDate": "28  Nov",
+    "departureStation": null,
+    "arrivalTime": "12:10 AM",
+    "arrivalDate": "30  Nov",
+    "arrivalStation": null,
+    "travelTime": null
+  }
+}

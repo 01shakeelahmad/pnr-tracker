@@ -1,0 +1,15 @@
+{
+  "name": "irctc-pnr-tracker",
+  "version": "2.0.0",
+  "description": "IRCTC PNR Status Tracker using Makemytrip and Telegram/GitHub Actions",
+  "main": "pnr-tracker.js",
+  "scripts": {
+    "start": "node pnr-tracker.js",
+    "test": "node pnr-tracker.js"
+  },
+  "dependencies": {
+    "puppeteer": "^23.0.0",
+    "axios": "^1.7.2",
+    "dotenv": "^16.4.5"
+  }
+}
