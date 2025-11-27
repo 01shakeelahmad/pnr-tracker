@@ -1,15 +1,41 @@
-{
-  "name": "irctc-pnr-tracker",
-  "version": "2.0.0",
-  "description": "IRCTC PNR Status Tracker using Makemytrip and Telegram/GitHub Actions",
-  "main": "pnr-tracker.js",
-  "scripts": {
-    "start": "node pnr-tracker.js",
-    "test": "node pnr-tracker.js"
-  },
-  "dependencies": {
-    "puppeteer": "^23.0.0",
-    "axios": "^1.7.2",
-    "dotenv": "^16.4.5"
-  }
-}
+name: Daily PNR Tracker
+
+on:
+  schedule:
+    # Runs at 08:00 AM IST daily
+    - cron: '30 2 * * *'
+  workflow_dispatch: # This adds the "Run workflow" button
+
+jobs:
+  check-pnr:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Install Dependencies
+        run: npm install
+
+      - name: Run Tracker
+        env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          PNR_NUMBER: ${{ secrets.PNR_NUMBER }}
+        run: node pnr-tracker.js
+
+      - name: Save History
+        run: |
+          git config --global user.name "GitHub Action Bot"
+          git config --global user.email "actions@github.com"
+          git pull
+          if [ -f pnr-history.json ]; then
+            git add pnr-history.json
+            git commit -m "Update PNR history" || exit 0
+            git push
+          fi
